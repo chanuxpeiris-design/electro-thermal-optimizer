@@ -1,7 +1,7 @@
 import math
 import sys
-from materials_db import get_material_properties
-from water_properties_db import get_properties_by_range, PHASE_2_CONSTANTS
+from data_library.materials_db import get_material_properties
+from data_library.water_properties_db import get_properties_by_range, PHASE_2_CONSTANTS
 
 def get_valid_float(prompt, condition_func, error_msg):
     """

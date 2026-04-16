@@ -1,0 +1,25 @@
+# Prevents uploading the cached bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Prevents uploading virtual environments
+venv/
+.venv/
+env/
+
+# Prevents uploading the massive folder containing all React libraries
+dashboard-ui/node_modules/
+
+# Prevents uploading the compiled production build 
+dashboard-ui/dist/
+dashboard-ui/dist-ssr/
+
+# Prevents uploading local environment variables
+dashboard-ui/.env
+dashboard-ui/*.local
+
+# Operating System Junk
+.DS_Store
+Thumbs.db

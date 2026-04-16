@@ -1,4 +1,14 @@
-This is an electro-thermal steam generation optimizer built on strict conditions and precisie mathematical calculations based on the follwing topics;
+IMPORTANT INSTRUCTIONS
+
+To run the python program only, open your terminal and run : python calculator.py
+
+To run the live dashboard open your terminal and run : python app.py
+and open another new terminal, type : cd dashboard-ui 
+and in the same terminal type: run npm dev
+
+PROJECT INFORMATION
+
+This is an electro-thermal steam generation optimizer built on strict conditions and precise mathematical calculations based on the follwing topics;
 
 1. Fluid Mechanics 
 2. Heat Transfer 
@@ -6,7 +16,7 @@ This is an electro-thermal steam generation optimizer built on strict conditions
 4. Kinematics 
 5. Solid Mechanics
 
-Main objective is to get the optimal length with a suitable material to a build a pipe inside a vacuum where the two ends are connected to a voltage source. User inserts water at an initial temperature from the starting point and expect a target temperature in the ending end. For this procedure heat generated thorugh the resistivity of the material and because the pipe is in a vacuum the outer wall is adiabatic.
+Main objective is to get the optimal length with a suitable material to a build a pipe inside a vacuum where the two ends are connected to a voltage source. User inserts water at an initial temperature from the starting point and expect a target temperature in the ending point. For this procedure heat is generated through resistivity of the material and because the pipe is in a vacuum the outer wall is adiabatic.
 
 conditions
 
@@ -23,38 +33,38 @@ Terms
 
 Numbers 1,2 and 3 are for each phase such as liquid, two phase and vapor
 
-Ti = initial temperature
-Tf = final temperature
-T_sat = saturated temperature (100 degree Celsius at 1 atm)
-T_b,1 = bulk temperature at liquid phase
-T_b,3 = bulk temperature at vapor phase
-T_serv = Temperature of service of the material
-T_wall = wall temperature of the pipe
-T_melt = melting temperature of the material
-Di = internal diameter
-De = external diameter
-c_1,2,3 = specific heat capacity of liquid, two phase, vapor
-l_tot = total length
-l_1,2,3 = length of tube in liquid, two phase, vapor
-v_1,2,3 - velocity of fluid in liquid, two phase, vapor
-Aw = cross sectional area pipe 
-Ai = internal area of the tube 
-th = thickness
-L = latent heat at 1 atm
-I = current
-m_dot = mass flow
-Re_1,2,3 = Reynold's number liquid, two phase, vapor
-Nu_1,2,3 = Nusselt's number liquid, two phase, vapor
-Pr_1,2,3 = Prandtl Number liquid, two phase, vapor
-k_s = thermal conductivity of solid
-k_1,2,3 = thermal conductivity of liquid, two phase, vapor
-rho_1,2,3 = density of liquid, two phase, vapor
-rho_s = density of material
-M_s = mass of the material
-t_1,2,3 = time for each phase liquid, two phase, vapor
-t_tot = total time
-mu_1,2,3 = dynamic viscosity of liquid, two phase, vapor
-r_s = electrical resistivity of material
+1. Ti = initial temperature
+2. Tf = final temperature
+3. T_sat = saturated temperature (100 degree Celsius at 1 atm)
+4. T_b,1 = bulk temperature at liquid phase
+5. T_b,3 = bulk temperature at vapor phase
+6. T_serv = Temperature of service of the material
+7. T_wall = wall temperature of the pipe
+8. T_melt = melting temperature of the material
+9. Di = internal diameter
+10. De = external diameter
+11. c_1,2,3 = specific heat capacity of liquid, two phase, vapor
+12. l_tot = total length
+13. l_1,2,3 = length of tube in liquid, two phase, vapor
+14. v_1,2,3 - velocity of fluid in liquid, two phase, vapor
+15. Aw = cross sectional area pipe 
+16. Ai = internal area of the tube 
+17. th = thickness
+18. L = latent heat at 1 atm
+19. I = current
+20. m_dot = mass flow
+21. Re_1,2,3 = Reynold's number liquid, two phase, vapor
+22. Nu_1,2,3 = Nusselt's number liquid, two phase, vapor
+23. Pr_1,2,3 = Prandtl Number liquid, two phase, vapor
+24. k_s = thermal conductivity of solid
+25. k_1,2,3 = thermal conductivity of liquid, two phase, vapor
+26. rho_1,2,3 = density of liquid, two phase, vapor
+27. rho_s = density of material
+28. M_s = mass of the material
+29. t_1,2,3 = time for each phase liquid, two phase, vapor
+30. t_tot = total time
+31. mu_1,2,3 = dynamic viscosity of liquid, two phase, vapor
+32. r_s = electrical resistivity of material
 
 Inputs
 
@@ -83,4 +93,6 @@ Constraints
 2. 0 < Di < De
 3. 0 < th
 4. 0 < I
+5. T_wall,max > Tf
+6. m_dot > 0
 
